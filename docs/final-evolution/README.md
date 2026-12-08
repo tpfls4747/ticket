@@ -61,3 +61,4 @@
 ### STEP 06 초안 (2026-12-08)
 
 8. [제출용 1장·3장 PDF 초안](step06_submission-drafts/README.md): 1장 = X-17 + 양방향 비교 화면, 3장 1쪽 = X-04. 초안 표시와 「기간 확인 필요」·「공개 링크 확정 전」이 남아 있고, 사용자 검증은 미실시로 적었습니다.
+9. [1장·3장 디자인 재구성 계획](step06_submission-drafts/DESIGN_REFINEMENT_PLAN.md): 4C-2B 디자인 시스템 재사용. 계획만 있고, 제작은 검증과 v3 이후입니다.
