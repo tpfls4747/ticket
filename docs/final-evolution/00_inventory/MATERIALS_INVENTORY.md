@@ -65,3 +65,18 @@ ChatGPT Work의 문서는 이 세션에서 열 수 없습니다. Markdown(또는
 | Nemotron 가상 시나리오 8개 | 저장소에 없음 (`docs/KNOWN_ISSUES.md` C-7) | ⏳ 공개해도 되는 형태라면 `docs/final-evolution/step02_research-evidence/ai-simulation/` |
 | NOL 약관·공연별 안내 원문 | 없음 (C-1, C-2) | ⏳ 공개 문서의 출처 링크와 발췌만 |
 | 인터뷰·사용성 테스트 결과 | 아직 진행 전 | 원본은 **저장소 밖**. 익명화 요약만 `docs/final-evolution/step04b_validation-results/` |
+
+---
+
+## STEP 05B 갱신 (2026-12-08)
+
+위 표는 STEP 05A 기준입니다. 이후 바뀐 점만 적습니다. 전체 색인은 [SOURCE_INDEX.md](../SOURCE_INDEX.md)에 있습니다.
+
+| 자료 | 변화 |
+|---|---|
+| STEP 02 | ✅ 일부 받음 → `step02_research-evidence/STEP02_Research_and_Problem_Definition.md`, `Seat-Swap-Direct-Quote-Kit.md`, `data/*_public.xlsx`, `assets/Seat-Swap-Research-Chart.png`. 파일명은 받은 이름을 따름 (위 표의 `STEP02_Research_Evidence.md` 대신) |
+| STEP 01 · 03 · 04A | ⏳ 여전히 받지 못함 (통합 ZIP이 업로드되지 않음) |
+| ADD-01 캡처 JPG, AS-IS/TO-BE·플로우·상태 다이어그램, 그래프 PNG 원본 | ⏳ 받지 못함 |
+| X 교환글 분류표 | ✅ 공개용 익명본 추가: `step02_research-evidence/data/Seat-Swap-X-Research_public.xlsx`. 루트 원본은 그대로 (처리 방법은 사용자 결정) |
+| 사용자 검증 질문 10개 | ✅ 증거 매트릭스 익명본의 「사용자 검증 질문」 시트 |
+| 4C-2B 편집 원본 | ❌ 다시 찾았지만 없음. 복원 가능성 분석은 `step05b_handoff-refinement/02_…` |

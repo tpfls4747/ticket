@@ -26,6 +26,8 @@
 | `step03_service-planning/` | STEP 03 Service Planning & UX Strategy | ⏳ 문서 받아야 함 |
 | `step04a_validation-prep/` | STEP 04A User Validation Preparation | ⏳ 문서 받아야 함 |
 | [`step05a_pre-validation-audit/`](step05a_pre-validation-audit/) | STEP 05A 진단·QA·관찰 기준 | ✅ |
+| [`step05b_handoff-refinement/`](step05b_handoff-refinement/) | STEP 05B 자료 통합 · 원본 탐색과 복원 위험 · 개인정보·히스토리 · QA 반영 계획 · 장별 포트폴리오 계획 | ✅ 계획 (기준 버전 변경 없음) |
+| [`SOURCE_INDEX.md`](SOURCE_INDEX.md) | 모든 자료의 출처·공개 여부·위치 색인 | ✅ |
 | [`evidence/`](evidence/) | 자동 점검 실행 결과 | ✅ 2026-12-08 실행분 |
 | `../../archive/pre-validation-baseline-2026-12-08/` | Baseline v2 (8장·16장) 백업 | ✅ |
 
@@ -40,3 +42,14 @@
 1. [진단 보고서](step05a_pre-validation-audit/STEP05A_Pre-Validation_Audit.md): 현황, 백업, QA, 기준 버전, 문제, 계획
 2. [관찰 항목 정의 (Q1~Q6)](step05a_pre-validation-audit/OBSERVATION_GUIDE.md): 사용자 검증 때 볼 항목과 기준. 발견된 사실과 가설을 구분
 3. [부록: v1(10장) 첫 진단](step05a_pre-validation-audit/appendix_v1-10p_audit.md)
+
+## STEP 05B 문서 (2026-12-08)
+
+> 위 폴더 표의 `step02_research-evidence/`는 STEP 05B에서 **일부 채워졌습니다** (STEP 02 문서, 직접 인용 자료, 익명화 엑셀 2개, 그래프). STEP 01·03·04A는 아직 받지 못했습니다.
+
+1. [개요와 결정 사항](step05b_handoff-refinement/README.md)
+2. [자료 통합 결과](step05b_handoff-refinement/01_MATERIALS_INTEGRATION.md)
+3. [편집 원본 탐색과 복원 위험](step05b_handoff-refinement/02_SOURCE_SEARCH_AND_RESTORATION_RISK.md): 복원 보류
+4. [개인정보와 히스토리 노출](step05b_handoff-refinement/03_PRIVACY_AND_HISTORY_EXPOSURE.md): 히스토리 재작성 보류
+5. [QA 반영 계획](step05b_handoff-refinement/04_QA_REFINEMENT_PLAN.md)
+6. [포트폴리오 발전 계획 (장별)](step05b_handoff-refinement/05_PORTFOLIO_EVOLUTION_PLAN.md)

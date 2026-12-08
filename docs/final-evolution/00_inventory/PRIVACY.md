@@ -42,3 +42,13 @@ private/
 3. **히스토리에서 제거**: 모든 브랜치의 기록을 다시 써야 하고 되돌리기 어려움. 진행하려면 별도로 명시적인 승인이 필요
 
 이번 단계에서는 **어느 쪽도 실행하지 않았고**, 새로 만든 백업 폴더에도 이 파일을 복사하지 않았습니다.
+
+---
+
+## STEP 05B 갱신 (2026-12-08)
+
+- 위 표의 숫자를 다시 세었습니다. 「교환글 분류」의 핸들 19개는 표본 기준입니다. 「검색 및 제외 기록」까지 합치면 **고유 핸들 29개, 게시글 URL 37개**입니다. 다른 텍스트 파일에서는 0건입니다. `claude/seat-swap-final-evolution`에도 같은 파일이 루트에 있습니다.
+- **선택지 2(익명화본)를 추가로 진행했습니다**: `step02_research-evidence/data/Seat-Swap-X-Research_public.xlsx`. 루트 원본은 지우지 않았고, 히스토리도 다시 쓰지 않았습니다.
+- 새로 받은 증거 매트릭스(원문 링크 23개)는 익명본만 저장소에 올렸습니다. 원본은 저장소 밖에 있습니다.
+- 노출 범위와 정리 방법(비공개 전환 / 새 저장소 / `filter-repo` + 강제 푸시 + GitHub Support)은 [03_PRIVACY_AND_HISTORY_EXPOSURE.md](../step05b_handoff-refinement/03_PRIVACY_AND_HISTORY_EXPOSURE.md)에 있습니다.
+- `private/` 폴더는 `.gitignore`에 들어 있어 커밋되지 않습니다(`git check-ignore`로 확인).
