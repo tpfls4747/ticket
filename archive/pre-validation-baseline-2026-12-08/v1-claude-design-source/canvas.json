@@ -1,0 +1,225 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Components.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P09 컴포넌트",
+      "w": 1920,
+      "x": 6000,
+      "y": 1200
+    },
+    "Cover.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P01 표지",
+      "w": 1920,
+      "x": 0,
+      "y": 0
+    },
+    "Done.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "05 교환 완료",
+      "w": 390,
+      "x": 1880,
+      "y": 0
+    },
+    "Expired.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "06 예외: 응답 시간 초과",
+      "w": 390,
+      "x": 2350,
+      "y": 0
+    },
+    "Flow.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P06 유저 플로우",
+      "w": 1920,
+      "x": 0,
+      "y": 1200
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "01 예매 상세",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "Match.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "04 교환 제안",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    },
+    "Overview.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P02 개요",
+      "w": 1920,
+      "x": 2000,
+      "y": 0
+    },
+    "PairDone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "10 연석 완료",
+      "w": 390,
+      "x": 1410,
+      "y": 1300
+    },
+    "PairMode.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "07 교환 방식 선택 (2매)",
+      "w": 390,
+      "x": 0,
+      "y": 1300
+    },
+    "PairReceive.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "09 옆자리 관객이 받는 제안",
+      "w": 390,
+      "x": 940,
+      "y": 1300
+    },
+    "PairSeat.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "08 연석 만들기: 방향 선택",
+      "w": 390,
+      "x": 470,
+      "y": 1300
+    },
+    "Policy.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P05 정책과 제약",
+      "w": 1920,
+      "x": 8000,
+      "y": 0
+    },
+    "Problem.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P03 문제 정의",
+      "w": 1920,
+      "x": 4000,
+      "y": 0
+    },
+    "Request.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "02 교환 조건 등록",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "Research.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P04 데스크 리서치",
+      "w": 1920,
+      "x": 6000,
+      "y": 0
+    },
+    "Retro.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P10 회고",
+      "w": 1920,
+      "x": 8000,
+      "y": 1200
+    },
+    "UIExchange.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P07 UI 좌석·회차 교환",
+      "w": 1920,
+      "x": 2000,
+      "y": 1200
+    },
+    "UIPair.dc.html": {
+      "h": 1080,
+      "page": "portfolio",
+      "title": "P08 UI 연석 만들기",
+      "w": 1920,
+      "x": 4000,
+      "y": 1200
+    },
+    "Waiting.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "03 매칭 대기",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-13T00:25:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "flowTitle": {
+      "kind": "title1",
+      "maxW": 2740,
+      "text": "예매 앱 안의 좌석·회차 교환 플로우",
+      "w": 240,
+      "x": 0,
+      "y": -260
+    },
+    "pairTitle": {
+      "kind": "title1",
+      "maxW": 1800,
+      "text": "연석 만들기: 떨어진 2장을 나란히",
+      "w": 240,
+      "x": 0,
+      "y": 1040
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Request.dc.html",
+    "Waiting.dc.html",
+    "Match.dc.html",
+    "Done.dc.html",
+    "Expired.dc.html",
+    "PairMode.dc.html",
+    "PairSeat.dc.html",
+    "PairReceive.dc.html",
+    "PairDone.dc.html",
+    "Cover.dc.html",
+    "Overview.dc.html",
+    "Problem.dc.html",
+    "Research.dc.html",
+    "Policy.dc.html",
+    "Flow.dc.html",
+    "UIExchange.dc.html",
+    "UIPair.dc.html",
+    "Components.dc.html",
+    "Retro.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "screens",
+      "name": "화면"
+    },
+    {
+      "id": "portfolio",
+      "name": "포트폴리오"
+    }
+  ],
+  "title": "티켓 교환 UX/UI 포트폴리오"
+}
