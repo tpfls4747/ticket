@@ -58,3 +58,11 @@ STEP 05B 기준 (2026-12-08) · 브랜치 `claude/seat-swap-final-evolution`
 | ADD-01 캡처 JPG | 내부 | 저장소 밖 (공개 전 별도 검토) |
 | 그래프 원본 PNG | 내부 | 저장소 밖 (공개본은 기존 대체본 유지) |
 | 4C-2B·8장 편집 원본 | — | 여전히 없음 |
+
+## 5. 제출물 초안 (2026-12-08)
+
+| 자료 | 공개 | 위치 |
+|---|---|---|
+| 1장 PDF 초안 (X-17 + 양방향 비교 화면) | 공개 | [`step06_submission-drafts/Seat-Swap_1p_draft.pdf`](step06_submission-drafts/Seat-Swap_1p_draft.pdf) |
+| 3장 PDF 초안 (1쪽 X-04) | 공개 | [`step06_submission-drafts/Seat-Swap_3p_draft.pdf`](step06_submission-drafts/Seat-Swap_3p_draft.pdf) |
+| 양방향 비교 화면 캡처 | 공개 | `step06_submission-drafts/assets/` (기준 8장 HTML 06장에서 캡처, 모의 데이터) |

@@ -1,0 +1,44 @@
+/* Seat Swap 제출용 PDF 초안 공통 스타일 · A4 가로 */
+@page { size: 297mm 210mm; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'Noto Sans KR', 'WenQuanYi Zen Hei', sans-serif; color: #191B22; font-size: 9.2pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 297mm; height: 210mm; padding: 11mm 13mm 9mm; position: relative; overflow: hidden; page-break-after: always; background: #fff; }
+.page:last-child { page-break-after: auto; }
+.top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #E3E4EA; padding-bottom: 2.4mm; margin-bottom: 4.5mm; font-size: 8pt; color: #5F6370; }
+.top b { color: #4B3BC8; letter-spacing: .04em; }
+.draft { color: #B4232C; font-weight: 700; }
+h1 { font-size: 21pt; line-height: 1.25; margin: 0 0 2mm; letter-spacing: -.01em; }
+h2 { font-size: 15pt; line-height: 1.3; margin: 0 0 1.5mm; letter-spacing: -.01em; }
+h3 { font-size: 9.5pt; margin: 0 0 1.2mm; color: #4B3BC8; }
+.lede { font-size: 10.5pt; color: #33363F; margin: 0 0 4mm; }
+.em { color: #4B3BC8; }
+.quote { border-left: 1.4mm solid #4B3BC8; background: #F4F2FF; padding: 3mm 4mm; border-radius: 0 2mm 2mm 0; margin-bottom: 3mm; }
+.quote q { display: block; font-size: 13.5pt; font-weight: 700; line-height: 1.35; quotes: '“' '”'; }
+.quote .src { font-size: 7.4pt; color: #5F6370; margin-top: 1.2mm; }
+.quote .why { font-size: 8.6pt; margin-top: 1.6mm; }
+.tag { display: inline-block; font-size: 6.8pt; font-weight: 700; padding: .3mm 1.6mm; border-radius: 1mm; margin-right: 1mm; vertical-align: 1px; }
+.t-obs { background: #E6F4EA; color: #1F6B3A; }
+.t-hyp { background: #FFF1DB; color: #8A5300; }
+.t-dec { background: #E9E6FF; color: #3A2DA8; }
+.t-lim { background: #F1F2F5; color: #4A4E5A; }
+.t-todo { background: #FDE8EA; color: #A3202A; }
+.stat { display: flex; gap: 4mm; margin-bottom: 3mm; }
+.stat div { flex: 1; border: 1px solid #E3E4EA; border-radius: 2mm; padding: 2.4mm 3mm; }
+.stat strong { display: block; font-size: 17pt; line-height: 1.1; color: #4B3BC8; }
+.stat span { font-size: 7.8pt; color: #4A4E5A; }
+.box { border: 1px solid #E3E4EA; border-radius: 2mm; padding: 2.8mm 3.4mm; margin-bottom: 3mm; }
+.box p { margin: 0 0 1mm; }
+.small { font-size: 7.6pt; color: #5F6370; }
+.flow { display: flex; align-items: center; gap: 1mm; font-size: 7.6pt; font-weight: 700; }
+.flow span { white-space: nowrap; background: #F4F2FF; border-radius: 1.4mm; padding: 1.2mm 2.2mm; }
+.flow span.done { background: #4B3BC8; color: #fff; }
+.flow i { font-style: normal; color: #9A9DAA; }
+table { border-collapse: collapse; width: 100%; font-size: 7.8pt; }
+th, td { border-bottom: 1px solid #E3E4EA; padding: 1.1mm 1.4mm; text-align: left; vertical-align: top; }
+th { color: #5F6370; font-weight: 500; }
+img { display: block; max-width: 100%; }
+.shot { border: 1px solid #E3E4EA; border-radius: 2mm; }
+.foot { position: absolute; left: 13mm; right: 13mm; bottom: 5.5mm; display: flex; justify-content: space-between; font-size: 7pt; color: #8A8D99; border-top: 1px solid #EEEFF3; padding-top: 1.6mm; }
+ul { margin: 0; padding-left: 4mm; }
+li { margin-bottom: .6mm; }

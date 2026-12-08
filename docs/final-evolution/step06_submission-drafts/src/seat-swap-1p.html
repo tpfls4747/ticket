@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Seat Swap · 1장 요약 (초안)</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .grid { display: grid; grid-template-columns: 96mm 1fr 70mm; gap: 6mm; }
+  .shotwrap { text-align: center; }
+  .shotwrap img { height: 118mm; width: auto; margin: 0 auto; }
+  .cap { font-size: 7.6pt; color: #5F6370; margin-top: 1.4mm; text-align: left; }
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="top">
+    <span><b>SEAT SWAP</b> · 공연 티켓 좌석·회차 교환 UX 콘셉트 (NOL티켓 기능 제안 · 공식 기능 아님)</span>
+    <span>개인 프로젝트 · 리서치 · UX · UI · 인터랙티브 프로토타입 · <span class="draft">[기간 확인 필요]</span> · <span class="draft">초안 2026-12-08</span></span>
+  </div>
+
+  <h1>두 사람의 조건이 맞는지, <span class="em">제안하기 전에</span> 판단할 수 있게</h1>
+  <p class="lede">공연 예매자가 기존 티켓과 교환 후보를 비교해, 서로의 조건이 맞는지 제안 전에 확인하도록 설계했어요. 상대가 수락해도 최종 확인을 거쳐야 교환이 완료돼요.</p>
+
+  <div class="grid">
+    <div>
+      <h3>실제 교환글에서 본 것</h3>
+      <div class="quote">
+        <q>디엠으로 날짜랑 대략적인 좌석 위치 알려주세요</q>
+        <div class="src">X-17 · X 공개 교환글 발췌 · 2026.11.18 열람 기록 (12.08 재열람 불가)</div>
+        <div class="why"><span class="tag t-obs">관찰</span>희망 회차 두 개와 구역별 열·통로 조건을 적은 뒤, 상대의 날짜와 위치는 DM으로 따로 물었어요.<br>
+        <span class="tag t-hyp">해석·가설</span>게시글만으로는 상대 표가 내 조건에 맞는지 알 수 없어요. 상대에게도 맞는지는 더 알기 어려워요.</div>
+      </div>
+      <div class="stat">
+        <div><strong>16 / 21</strong><span>회차와 구역을 함께 제시한 글 (76.2%)</span></div>
+        <div><strong>21건</strong><span>X 공개 교환글 · 2026.11.18 수집 · 1인 분류</span></div>
+      </div>
+      <p class="small">글당 평균 조건 3.86개 · 거래 결과는 21건 모두 확인 불가 · 표본이 작고 공개 글만 볼 수 있어 수치는 이 표본에 한정해요.</p>
+    </div>
+
+    <div class="shotwrap">
+      <img class="shot" src="../assets/Seat-Swap-Compare-Screen_8p-06.png" alt="양방향 조건 확인 화면과 교환 전후 비교 화면">
+      <div class="cap">대표 화면 · 핵심본 06장 <b>① 양방향 조건 확인</b>: 내 조건 ↔ 상대 티켓, 상대 조건 ↔ 내 티켓을 따로 판정 · <b>② 교환 전후 비교</b>: 다른 점·같은 점·확인 필요를 보고 동의해야 제안 (모의 데이터)</div>
+    </div>
+
+    <div>
+      <h3>설계 결정</h3>
+      <div class="box">
+        <p><span class="tag t-dec">결정</span><b>후보는 양쪽 필수 조건이 모두 맞을 때만</b></p>
+        <p>선호가 다르면 후보로 남기고 차이를 보여 줘요.</p>
+        <p class="small">검토한 대안 · 내 조건만 맞으면 후보로 보여 주기 → 상대가 원하지 않는 제안이 생겨 버림</p>
+      </div>
+      <div class="box">
+        <p><span class="tag t-dec">결정</span><b>수락은 완료가 아니에요</b></p>
+        <div class="flow" style="margin:1.4mm 0 1.6mm"><span>제안</span><i>→</i><span>상대 수락</span><i>→</i><span>최종 확인</span><i>→</i><span class="done">교환 완료</span></div>
+        <p class="small">실패하면 원래 티켓을 유지해요 (목표 UX · 운영 정책은 확인 필요)</p>
+      </div>
+      <div class="box">
+        <h3 style="margin-bottom:.8mm">검증 범위</h3>
+        <p><span class="tag t-obs">확인함</span>모의 데이터로 동작하는 프로토타입 · 자동 점검으로 흐름 동작 확인</p>
+        <p><span class="tag t-todo">미실시</span>사용자 인터뷰 · 사용성 테스트. 검증 계획(3~5명, 과업 4개)만 준비됨</p>
+      </div>
+      <p class="small">시연 · 핵심본 05장(일반 교환), 07장(연석 실험) · <span class="draft">[공개 링크 확정 전]</span></p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>출처 · X 공개 교환글 21건 분류표(익명본) · 직접 인용은 공개 게시글 발췌이며 인터뷰 발언이 아니에요 · 정책 값(응답 12시간 등)은 프로토타입용 가상 규칙</span>
+    <span>Seat Swap · 1 / 1</span>
+  </div>
+</section>
+</body>
+</html>

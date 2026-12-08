@@ -57,3 +57,7 @@
 ### STEP 05B 후속 (2026-12-08)
 
 7. [STEP 01~04A 묶음 연결](step05b_handoff-refinement/06_STEP01-04A_HANDOFF_LINKAGE.md): Internal-Reference는 비공개 참조, 다이어그램 3장 공개(`step03_service-planning/assets/`). STEP 01·03·04A 폴더는 공개 문서 없이 README에 요약 연결만 있습니다.
+
+### STEP 06 초안 (2026-12-08)
+
+8. [제출용 1장·3장 PDF 초안](step06_submission-drafts/README.md): 1장 = X-17 + 양방향 비교 화면, 3장 1쪽 = X-04. 초안 표시와 「기간 확인 필요」·「공개 링크 확정 전」이 남아 있고, 사용자 검증은 미실시로 적었습니다.
