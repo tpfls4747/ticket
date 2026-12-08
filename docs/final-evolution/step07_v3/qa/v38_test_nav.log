@@ -1,0 +1,4 @@
+테스트 실행 실패: TypeError: Cannot read properties of undefined (reading 'evaluate')
+    at linksOnVisible (tools/test_nav.cjs:50:41)
+    at clickByLabel (tools/test_nav.cjs:108:27)
+    at tools/test_nav.cjs:114:11

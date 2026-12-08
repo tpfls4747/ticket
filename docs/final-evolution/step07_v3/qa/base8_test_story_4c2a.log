@@ -1,0 +1,18 @@
+[1 보드 보존과 순서]
+  FAIL 보드 16장 보존  — 8
+  FAIL 본문 11 + 부록 5 표시 순서  — p01-cover,c02-problem,c03-research,c04-strategy,c05-solution,c06-matching,c07-pair,c08-retro
+  PASS 보드 앵커 id = board-01 ~ board-16
+  FAIL 보드 이름 = 번호 · 이름 / 부록 X (번호) · 이름  — 01 · 표지 | 02 · 프로젝트와 문제전체 보기 02·03장에서 자세히 → | 03 · 리서치와 인사이트전체 보기 04장에서 자세히 → | 04 · 핵심 UX 전략전체 보기 05·06·07장에서 자세히 → | 05 · 대표 앱 UI · 좌석·회차 교환전체 보기 08장에서 자세히 → | 06 · 양방향 매칭과 교환 흐름전체 보기 09 · 부록 A·B장에서 자세히 → | 07 · 연석 만들기 · 실험 기능전체 보기 10 · 부록 C장에서 자세히 → | 08 · 검증 · 한계 · 회고전체 보기 11 · 부록 D·E장에서 자세히 →
+[2 목차]
+  FAIL 목차 항목 16개  — 11
+  FAIL 목차 링크가 모두 실제 보드를 가리킴 (본문 → 부록 순서)  — seat-swap-curated.html,ticket-exchange-portfolio.html,ticket-exchange-portfolio.html,#board-01,#board-02,#board-03,#board-04,#board-05,#board-06,#board-07,#board-08
+  FAIL 목차 번호 표기 = 보드 번호  — 핵심 보기 · 8장 | 전체 보기 · 16장 | 전체 보기(16장) | 01표지 | 02프로젝트와 문제 | 03리서치와 인사이트 | 04핵심 UX 전략 | 05대표 앱 UI · 좌석·회차 교환 체험 | 06양방향 매칭과 교환 흐름 | 07연석 만들기 · 실험 기능 체험 | 08검증 · 한계 · 회고
+  FAIL 목차에 체험형 표시 2개 (08·10장)  — #board-05,#board-07
+page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('nav.toc a[href="#board-13"]')[22m
+
+    at tools/test_story_4c2a.cjs:42:14 {
+  log: [ `  - waiting for locator('nav.toc a[href="#board-13"]')` ],
+  name: 'TimeoutError'
+}

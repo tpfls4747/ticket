@@ -66,3 +66,13 @@ STEP 05B 기준 (2026-12-08) · 브랜치 `claude/seat-swap-final-evolution`
 | 1장 PDF 초안 (X-17 + 양방향 비교 화면) | 공개 | [`step06_submission-drafts/Seat-Swap_1p_draft.pdf`](step06_submission-drafts/Seat-Swap_1p_draft.pdf) |
 | 3장 PDF 초안 (1쪽 X-04) | 공개 | [`step06_submission-drafts/Seat-Swap_3p_draft.pdf`](step06_submission-drafts/Seat-Swap_3p_draft.pdf) |
 | 양방향 비교 화면 캡처 | 공개 | `step06_submission-drafts/assets/` (기준 8장 HTML 06장에서 캡처, 모의 데이터) |
+
+## 6. 웹 포트폴리오 V3 (2026-12-08)
+
+| 자료 | 공개 | 위치 |
+|---|---|---|
+| V3 핵심 8장 · 전체 16장 HTML | 공개 | [`v3/`](../../v3/) (기준본에서 빌드, 기준본은 수정 안 함) |
+| V3 빌드·점검 스크립트 | 공개 | [`tools/v3/`](../../tools/v3/) · [`tools/test_story_4c2b.cjs`](../../tools/test_story_4c2b.cjs) |
+| 변경 기록 · 비교 화면 · QA 결과 | 공개 | [`step07_v3/`](step07_v3/) |
+| Q6 개선안 | 공개 | [`step07_v3/Q6_DEFAULTS_VS_COPY.md`](step07_v3/Q6_DEFAULTS_VS_COPY.md) |
+| 인용 원문 출처 (X 21건 분류표, ADD-01 캡처) | 내부 | 저장소 밖. V3에는 발췌 문장과 글 ID만 |

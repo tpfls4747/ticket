@@ -62,3 +62,8 @@
 
 8. [제출용 1장·3장 PDF 초안](step06_submission-drafts/README.md): 1장 = X-17 + 양방향 비교 화면, 3장 1쪽 = X-04. 초안 표시와 「기간 확인 필요」·「공개 링크 확정 전」이 남아 있고, 사용자 검증은 미실시로 적었습니다.
 9. [1장·3장 디자인 재구성 계획](step06_submission-drafts/DESIGN_REFINEMENT_PLAN.md): 4C-2B 디자인 시스템 재사용. 계획만 있고, 제작은 검증과 v3 이후입니다.
+
+### STEP 07 웹 포트폴리오 V3 (2026-12-08)
+
+10. [V3 변경 기록 · 비교 화면 · QA](step07_v3/README.md): `v3/` 폴더의 8장·16장 HTML. 기준본(`archive/pre-validation-baseline-2026-12-08/`)은 그대로 두고 `tools/v3/build_v3.py`로 다시 만듭니다. 실제 공개글 인용 7건(글 ID·출처·열람일 표시), 기존 방식 비교, 용어 정리, 부록 B 응답 시간 초과. 사용자 검증은 미실시입니다.
+11. [Q6 기본값 ↔ 문구 개선안](step07_v3/Q6_DEFAULTS_VS_COPY.md): V3에서 바꾸지 않고 따로 관리. 테스트 T01 뒤 결정합니다.
