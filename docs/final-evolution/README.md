@@ -53,3 +53,7 @@
 4. [개인정보와 히스토리 노출](step05b_handoff-refinement/03_PRIVACY_AND_HISTORY_EXPOSURE.md): 히스토리 재작성 보류
 5. [QA 반영 계획](step05b_handoff-refinement/04_QA_REFINEMENT_PLAN.md)
 6. [포트폴리오 발전 계획 (장별)](step05b_handoff-refinement/05_PORTFOLIO_EVOLUTION_PLAN.md)
+
+### STEP 05B 후속 (2026-12-08)
+
+7. [STEP 01~04A 묶음 연결](step05b_handoff-refinement/06_STEP01-04A_HANDOFF_LINKAGE.md): Internal-Reference는 비공개 참조, 다이어그램 3장 공개(`step03_service-planning/assets/`). STEP 01·03·04A 폴더는 공개 문서 없이 README에 요약 연결만 있습니다.

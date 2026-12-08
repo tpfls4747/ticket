@@ -44,3 +44,17 @@ STEP 05B 기준 (2026-12-08) · 브랜치 `claude/seat-swap-final-evolution`
 | 자동 점검 결과 | [`evidence/2026-12-08_step05a-automated-checks/`](evidence/2026-12-08_step05a-automated-checks/) | ✅ |
 | STEP 2A~4C-2A 작업 기록 | `docs/*.md` (기존, 수정 안 함) | ✅ |
 | 사용자 인터뷰·사용성 테스트 결과 | `step04b_validation-results/` (예정, 익명 요약만) | **미실시** |
+
+## 4. 후속 갱신 (2026-12-08): STEP 01~04A 묶음
+
+위 표의 「미수령」 중 다음이 채워졌습니다. 위 표는 그때 기록으로 두고, 지금 상태는 이 표를 따릅니다.
+
+| 자료 | 공개 | 위치 |
+|---|---|---|
+| STEP 01 최종 감사 | 내부 | 저장소 밖 (요약: [06 문서](step05b_handoff-refinement/06_STEP01-04A_HANDOFF_LINKAGE.md)) |
+| STEP 03 서비스 기획 · 정책·기능 명세 엑셀 | 내부 | 저장소 밖 (요약: 06 문서) |
+| STEP 04A 모집 안내 · 진행안 · 검증 기록 양식 | 내부 | 저장소 밖 (요약: 06 문서) · 검증 **미실시** |
+| AS-IS/TO-BE · 핵심 플로우 · 상태 전이 | **공개** | [`step03_service-planning/assets/`](step03_service-planning/assets/) |
+| ADD-01 캡처 JPG | 내부 | 저장소 밖 (공개 전 별도 검토) |
+| 그래프 원본 PNG | 내부 | 저장소 밖 (공개본은 기존 대체본 유지) |
+| 4C-2B·8장 편집 원본 | — | 여전히 없음 |

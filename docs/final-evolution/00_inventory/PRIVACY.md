@@ -52,3 +52,10 @@ private/
 - 새로 받은 증거 매트릭스(원문 링크 23개)는 익명본만 저장소에 올렸습니다. 원본은 저장소 밖에 있습니다.
 - 노출 범위와 정리 방법(비공개 전환 / 새 저장소 / `filter-repo` + 강제 푸시 + GitHub Support)은 [03_PRIVACY_AND_HISTORY_EXPOSURE.md](../step05b_handoff-refinement/03_PRIVACY_AND_HISTORY_EXPOSURE.md)에 있습니다.
 - `private/` 폴더는 `.gitignore`에 들어 있어 커밋되지 않습니다(`git check-ignore`로 확인).
+
+### 후속 갱신 (2026-12-08): STEP 01~04A 묶음
+
+- ZIP과 `Internal-Reference/` 전체는 공개 저장소에 올리지 않았습니다. 작업 공간 사본은 `private/2026-12-08_step01-04a-handoff/`(gitignore)에만 있습니다. 내부 자료실 링크, 원문 게시글 링크, 직접 발화가 들어 있기 때문입니다.
+- 공개한 것은 다이어그램 PNG 3장뿐입니다. 화면과 파일 메타데이터에 식별 정보가 없는 것을 확인했습니다.
+- ADD-01 캡처는 별도 검토 전까지 비공개입니다.
+- STEP 04A 기록 양식에 앞으로 들어갈 참가자 정보(동의, 발화, 기기)는 저장소 밖에서만 관리합니다. 공개 인용은 참가자의 문구 승인 뒤에만 씁니다.
